@@ -1,6 +1,30 @@
-# go-bot
+# go-go-interopbot
 
-[![Circle CI](https://circleci.com/gh/go-chat-bot/bot/tree/master.svg?style=svg)](https://circleci.com/gh/go-chat-bot/bot/tree/master) [![GoDoc](https://godoc.org/github.com/go-chat-bot/bot?status.png)](https://godoc.org/github.com/go-chat-bot/bot) [![Coverage Status](https://coveralls.io/repos/github/go-chat-bot/bot/badge.svg?branch=master)](https://coveralls.io/github/go-chat-bot/bot?branch=master) ![Go report](https://goreportcard.com/badge/github.com/go-chat-bot/bot) [![Reviewed by Hound](https://img.shields.io/badge/Reviewed_by-Hound-8E64B0.svg)](https://houndci.com)
+A Hubot IRC Bot
+![01_lint_dockerfile workflow](https://github.com/github/docs/actions/workflows/01_lint_dockerfile.yml/badge.svg)
+![02_release_please workflow](https://github.com/github/docs/actions/workflows/02_release_please.yml/badge.svg)
+![03_ci workflow](https://github.com/github/docs/actions/workflows/03_ci.yml/badge.svg)
+![nightly workflow](https://github.com/github/docs/actions/workflows/nightyl.yml/badge.svg)
+<!-- BADGIE TIME -->
+
+[![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
+
+<!-- END BADGIE TIME -->
+[![Source Code](https://img.shields.io/badge/source-GitHub-blue.svg?style |flat)](https://github.com/interoperable/go-go-interopbot)
+![01_lint_dockerfile workflow](https://github.com/interoperable/go-go-interopbot/actions/workflows/01_lint_dockerfile.yml/badge.svg?label |build&style |flat-square&branch |main)
+![02_release_please workflow](https://github.com/interoperable/go-go-interopbot/actions/workflows/02_release_please.yml/badge.svg?label |build&style |flat-square&branch |main)
+![03_ci workflow](https://github.com/interoperable/go-go-interopbot/actions/workflows/03_ci.yml/badge.svg?label |build&style |flat-square&branch |main)
+![nightly](https://github.com/interoperable/go-go-interopbot/actions/workflows/nightly.yml/badge.svg?label |build&style |flat-square&branch |main)
+[![Latest version](https://img.shields.io/github/tag/interoperable/go-go-interopbot.svg?label |release&style |flat&maxAge |3600)](https://github.com/interoperable/go-go-interopbot/tags)
+[![GitHub issues](https://img.shields.io/github/issues/interoperable/go-go-interopbot.svg)](https://github.com/interoperable/go-go-interopbot/issues)
+![GitHub License](https://img.shields.io/github/license/interoperable/go-go-interopbot)
+![Github stars](https://badgen.net/github/stars/interoperable/go-go-interopbot?icon |github&label |stars)
+![Github last-commit](https://img.shields.io/github/last-commit/interoperable/go-go-interopbot)
+[![GitHub forks](https://img.shields.io/github/forks/interoperable/go-go-interopbot.svg)](https://github.com/interoperable/go-go-interopbot/network)
+![Github forks](https://badgen.net/github/forks/interoperable/go-go-interopbot?icon |github&label |forks)
+
+
+
 
 IRC, Slack & Telegram bot written in [Go][go] using [go-ircevent][go-ircevent] for IRC connectivity, [nlopes/slack](https://github.com/nlopes/slack) for Slack and [Syfaro/telegram-bot-api](https://github.com/Syfaro/telegram-bot-api) for Telegram.
 
